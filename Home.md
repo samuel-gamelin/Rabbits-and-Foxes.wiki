@@ -1,1 +1,1 @@
-Welcome to the SYSC-3110 wiki!
+Welcome to the Rabbits and Foxes wiki!
